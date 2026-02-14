@@ -1,0 +1,18 @@
+body{
+    background-color: aliceblue;
+    font-family: 'Courier New', Courier, monospace;
+    color: rgb(100, 100, 100);
+}
+
+.main{
+display: flex;
+margin-top: 100px;
+flex-direction: column;
+align-items: center;
+}
+  
+    
+p{
+    border-bottom: 1px solid black;
+    font-style: italic;
+}
